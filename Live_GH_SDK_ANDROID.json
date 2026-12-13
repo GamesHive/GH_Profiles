@@ -1,7 +1,7 @@
 {
-	"adPriority": 1,
-	"IntPriority": 1,
-	"RwdPriority": 1,
+	"adPriority": 0,
+	"IntPriority": 0,
+	"RwdPriority": 0,
 	"IsTestAds": true,
 	"disableAds": false,
 	"IsForFamily": false,
@@ -19,11 +19,11 @@
 		"RwdEnabled": true
 	},
 	"applovinConfigs": {
-		"AdsEnabled": false,
+		"AdsEnabled": true,
 		"BannerEnabled": false,
 		"AppOpenEnabled": false,
-		"InterEnabled": false,
-		"RwdEnabled": false
+		"InterEnabled": true,
+		"RwdEnabled": true
 	},
 	"analyticsConfigs": {
 		"AppMatricaAnalyticsEnabled": true,
